@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgeaero-yolo"
+version = "1.0.0"
+description = "Hardware-Compiler-Quantization Co-Design for Real-Time Aerial Object Detection on Consumer Edge NPUs"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=2.1.0",
+    "ultralytics>=8.3.0",
+    "numpy>=1.23.0",
+    "onnx>=1.14.0",
+    "onnxruntime>=1.16.0",
+    "Pillow>=9.5.0",
+    "PyYAML>=6.0",
+    "opencv-python>=4.8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["edgeaero*"]

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+runs/
+weights/
+work_rknn_trc/
+*.pt
+*.onnx
+*.rknn
+*.mp4
+*.log
+.DS_Store
+Thumbs.db
